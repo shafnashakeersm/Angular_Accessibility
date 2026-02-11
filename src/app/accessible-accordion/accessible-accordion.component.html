@@ -1,0 +1,30 @@
+<div class="accordion">
+
+  <div *ngFor="let item of items; let i = index" class="accordion-item">
+
+    <button
+      #accordionButton
+      class="accordion-header"
+      role="button"
+      [attr.aria-expanded]="item.expanded"
+      [attr.aria-controls]="'panel-' + i"
+      [attr.id]="'accordion-header-' + i"
+      (click)="toggleItem(i)"
+      (keydown)="handleKeydown($event, i)"
+    >
+      {{ item.title }}
+    </button>
+
+    <div
+      class="accordion-panel"
+      *ngIf="item.expanded"
+      role="region"
+      [attr.id]="'panel-' + i"
+      [attr.aria-labelledby]="'accordion-header-' + i"
+    >
+      {{ item.content }}
+    </div>
+
+  </div>
+
+</div>

@@ -1,0 +1,28 @@
+.accordion {
+  width: 500px;
+  margin: 30px auto;
+  font-family: Arial, sans-serif;
+}
+
+.accordion-item {
+  border-bottom: 1px solid #ccc;
+}
+
+.accordion-header {
+  width: 100%;
+  padding: 15px;
+  font-size: 16px;
+  text-align: left;
+  background: #f4f4f4;
+  border: none;
+  cursor: pointer;
+}
+
+.accordion-header:focus {
+  outline: 3px solid #1976d2;
+}
+
+.accordion-panel {
+  padding: 15px;
+  background: #ffffff;
+}
